@@ -46,8 +46,7 @@ Iets kapot? Haal de map weg en start opnieuw: de mod begint dan schoon.
 
 ## Samen met andere mods
 
-- **Wayquill Extra** bevat alles van Wayquill. Ze kunnen niet samen in `mods` staan.
-- **KristalSearcher** doet hetzelfde als de kristallen hier. Kies er één.
+**KristalSearcher** doet hetzelfde als de kristallen hier. Kies er één.
 
 ---
 
